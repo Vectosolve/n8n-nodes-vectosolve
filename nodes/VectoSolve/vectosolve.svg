@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 60 60">
+  <defs>
+    <linearGradient id="vsGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#22c55e"/>
+      <stop offset="100%" stop-color="#0090ff"/>
+    </linearGradient>
+  </defs>
+  <rect width="60" height="60" rx="13" fill="#0d1526"/>
+  <path d="M13 15h9.5L30 33.5 37.5 15H47L30 49 13 15z" fill="url(#vsGrad)"/>
+</svg>

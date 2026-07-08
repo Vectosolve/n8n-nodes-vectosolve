@@ -1,0 +1,55 @@
+{
+  "name": "n8n-nodes-vectosolve",
+  "version": "1.0.0",
+  "description": "n8n community node for VectoSolve — vectorize images to clean SVG (and DXF for laser/CNC), remove backgrounds, upscale images, and generate SVGs from text prompts",
+  "keywords": [
+    "n8n-community-node-package",
+    "n8n",
+    "vectosolve",
+    "svg",
+    "vectorize",
+    "image-to-svg",
+    "png-to-svg",
+    "dxf",
+    "background-removal",
+    "upscale",
+    "laser-cutting",
+    "cricut",
+    "embroidery"
+  ],
+  "license": "MIT",
+  "homepage": "https://vectosolve.com/developers",
+  "author": {
+    "name": "VectoSolve",
+    "email": "contact@vectosolve.com"
+  },
+  "main": "index.js",
+  "scripts": {
+    "build": "tsc && node scripts/copy-assets.js",
+    "dev": "tsc --watch",
+    "prepublishOnly": "npm run build"
+  },
+  "files": [
+    "dist"
+  ],
+  "n8n": {
+    "n8nNodesApiVersion": 1,
+    "credentials": [
+      "dist/credentials/VectoSolveApi.credentials.js"
+    ],
+    "nodes": [
+      "dist/nodes/VectoSolve/VectoSolve.node.js"
+    ]
+  },
+  "engines": {
+    "node": ">=18.10"
+  },
+  "devDependencies": {
+    "@types/node": "^18.19.0",
+    "n8n-workflow": "^1.82.0",
+    "typescript": "^5.5.4"
+  },
+  "peerDependencies": {
+    "n8n-workflow": "*"
+  }
+}
